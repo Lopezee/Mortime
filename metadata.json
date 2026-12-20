@@ -1,0 +1,6 @@
+{
+  "name": "Device Shield & App Manager",
+  "description": "Comprehensive device service, app shield, popup blocker, and background persistence manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
